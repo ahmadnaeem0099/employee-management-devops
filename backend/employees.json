@@ -1,0 +1,59 @@
+
+[
+  {
+    "id": 1,
+    "name": "Ali Khan",
+    "email": "ali.khan@example.com",
+    "department": "Engineering",
+    "position": "Software Engineer"
+  },
+  {
+    "id": 2,
+    "name": "Sara Ahmed",
+    "email": "sara.ahmed@example.com",
+    "department": "HR",
+    "position": "HR Manager"
+  },
+  {
+    "id": 3,
+    "name": "Usman Malik",
+    "email": "usman.malik@example.com",
+    "department": "Engineering",
+    "position": "DevOps Engineer"
+  },
+  {
+    "id": 4,
+    "name": "Ayesha Noor",
+    "email": "ayesha.noor@example.com",
+    "department": "Finance",
+    "position": "Accountant"
+  },
+  {
+    "id": 5,
+    "name": "Hamza Ali",
+    "email": "hamza.ali@example.com",
+    "department": "Marketing",
+    "position": "Marketing Executive"
+  },
+  {
+    "id": 6,
+    "name": "Fatima Zahra",
+    "email": "fatima.zahra@example.com",
+    "department": "Engineering",
+    "position": "Frontend Developer"
+  },
+  {
+    "id": 7,
+    "name": "Bilal Hussain",
+    "email": "bilal.hussain@example.com",
+    "department": "HR",
+    "position": "Recruitment Specialist"
+  },
+  {
+    "id": 8,
+    "name": "Zainab Iqbal",
+    "email": "zainab.iqbal@example.com",
+    "department": "Finance",
+    "position": "Financial Analyst"
+  }
+]
